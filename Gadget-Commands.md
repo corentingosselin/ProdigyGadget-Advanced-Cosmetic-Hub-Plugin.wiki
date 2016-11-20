@@ -9,3 +9,4 @@ Example:
 To show the list of gadget you could use:
 /pg gadget `no permission`
 
+[Gadget Config](http://pastebin.com/RxbX92Qz)
