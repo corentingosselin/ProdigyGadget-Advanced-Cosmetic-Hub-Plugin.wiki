@@ -9,3 +9,5 @@ Example:
 To show the list of particle you could use:
 /pg particle `no permission`
 
+[Particle Config](http://pastebin.com/0UXrKSCp)
+
