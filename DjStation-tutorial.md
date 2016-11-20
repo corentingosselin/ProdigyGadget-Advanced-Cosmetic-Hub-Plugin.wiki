@@ -30,3 +30,9 @@ This step is optional. it shows a head of the player who is using the djstation.
 **Step 5: Start the party !**
 
 /pg ds join <djType> or Right click to the dj 
+
+
+**Step 6: Add you own songs**
+
+You can add your own song with noteblockapi.
+Just pour song.nbs in the songs folder and when you will open the music menu, it will display all of your songs.
