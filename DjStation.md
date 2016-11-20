@@ -22,9 +22,14 @@
 **To select a djstation's cosmetic:**
 
 /pg ds join <DjType> , /pg ds join `To display the dj type list`
+`prodigy.djstation.join`
 
 /pg ds setlazer <LazerRotation, /pg ds setlazer `To display all lazer rotation`
 
+`prodigy.djstation.animation.<RotationLazer>` Example: `prodigy.djstation.animation.circlerotation` 
+
 /pg ds setchoreography <Choreography>, /pg ds setchoreography `to display all choreography`
 
-... ect
+`prodigy.djstation.animation.<namechoreography>` Example: `prodigy.djstation.animation.crazychoreography` 
+
+... ect:  Permissions are the same for inventory selection.
