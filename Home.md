@@ -5,6 +5,7 @@
 **Commands & Permissions:**
 
 [Prodigy](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Prodigy-Main)
+[Gadget](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Gadget-Commands)
 
 **Tutorial:**
 
