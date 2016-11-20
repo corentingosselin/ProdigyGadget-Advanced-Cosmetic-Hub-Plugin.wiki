@@ -39,3 +39,5 @@
 `prodigy.djstation.animation.<namechoreography>` Example: `prodigy.djstation.animation.crazychoreography` 
 
 ... ect:  Permissions are the same for inventory selection.
+
+[DjStation Configuration](http://pastebin.com/H06wqAdy)
