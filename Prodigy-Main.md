@@ -8,5 +8,5 @@
 
 There is no permission when you interact with the selector, you can disable it to the config file:
 
-[[http://pastebin.com/gD8dQKue][Configuration Core]]
+[Configuration Core](http://pastebin.com/gD8dQKue)
  
