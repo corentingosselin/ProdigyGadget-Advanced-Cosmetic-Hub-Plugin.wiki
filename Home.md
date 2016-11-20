@@ -14,6 +14,8 @@
 
 **Tutorial:**
 
+[DjStation Tutorial](https://github.com/coco5843/ProdigygadgetTitanium/wiki/DjStation-tutorial)
+
  
 
 
