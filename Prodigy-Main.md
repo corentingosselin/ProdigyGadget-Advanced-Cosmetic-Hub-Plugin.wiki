@@ -8,7 +8,7 @@
 
 There is no permission when you interact with the selector, you can disable it to the config file:
 
-`# /*Welcome to ProdigyGadgetTitanium core configuration*/
+> # /*Welcome to ProdigyGadgetTitanium core configuration*/
 #  
 #  
 #  
@@ -86,5 +86,5 @@ Pet:
   data: 0
 3D Selector:
   enable: true
-`
+
 
