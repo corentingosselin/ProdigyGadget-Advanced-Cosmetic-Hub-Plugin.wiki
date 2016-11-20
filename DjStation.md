@@ -7,6 +7,8 @@
 
 /pg ds remove `prodigy.djstation.remove`
 
+/pg ds set `prodigy.djstation.set`
+
 /pg ds join `prodigy.djstation.join`
 
 /pg ds setlazer `prodigy.djstation.setlazer`
@@ -18,6 +20,10 @@
 /pg ds removeanimation `no permission`
 
 /pg ds clearanimations `no permission`
+
+**To setup djstation:**
+
+/pg ds set <type> , /pg ds set `To display the type list`
 
 **To select a djstation's cosmetic:**
 
