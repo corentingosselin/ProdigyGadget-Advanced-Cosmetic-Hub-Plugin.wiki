@@ -2,12 +2,12 @@
 
 ## Here you could find all of these informations:
 
-* Commands & Permissions:
+**Commands & Permissions:**
 
 [Prodigy](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Prodigy-Main)
 
-* Tutorial:
+**Tutorial:**
 
-    1. DjStation
+ 
 
 
