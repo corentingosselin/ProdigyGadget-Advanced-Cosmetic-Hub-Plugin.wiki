@@ -4,7 +4,7 @@
 
 ### * Commands & Permissions:
 
-    [Prodigy](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Prodigy-Main)
+[Prodigy](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Prodigy-Main)
 
 ### * Tutorial:
 
