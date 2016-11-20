@@ -8,6 +8,8 @@
 
 [Gadget](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Gadget-Commands)
 
+[Particle](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Particle)
+
 **Tutorial:**
 
  
