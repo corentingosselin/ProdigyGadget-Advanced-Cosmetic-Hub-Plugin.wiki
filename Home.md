@@ -10,6 +10,8 @@
 
 [Morph](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Morph)
 
+[Pet](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Pet)
+
 [Particle](https://github.com/coco5843/ProdigygadgetTitanium/wiki/Particle)
 
 [DjStation](https://github.com/coco5843/ProdigygadgetTitanium/wiki/DjStation)
