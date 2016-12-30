@@ -1,6 +1,6 @@
 This is a list of all Commands for morph:
 
-/pg morph prodigy.morph.<MorphName>
+/pg morph prodigy.morph."MorphName"
 
 Example:
 
