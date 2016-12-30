@@ -4,7 +4,7 @@ This is a list of all Commands for morph:
 
 Example:
 
-/pg particle forstlord prodigy.morph.pig
+/pg morph pig `prodigy.morph.pig`
 
 To show the list of morph you could use: /pg morph 
 
