@@ -32,7 +32,7 @@
 
 /pg ds setlazer <LazerRotation, /pg ds setlazer `To display all lazer rotation`
 
-`prodigy.djstation.animation.<RotationLazer>` Example: `prodigy.djstation.animation.circlerotation` 
+`prodigy.djstation.animation.<RotationLazer>` Example: `prodigy.djstation.animation.circlelazer` 
 
 /pg ds setchoreography <Choreography>, /pg ds setchoreography `to display all choreography`
 
