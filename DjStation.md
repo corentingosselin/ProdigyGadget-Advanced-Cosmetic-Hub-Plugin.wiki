@@ -40,4 +40,12 @@
 
 ... ect:  Permissions are the same for inventory selection.
 
+You can use ./pg ds join <type>
+with perm prodigy.djstation.join: Warning -> there is no type perm when you tip a command.
+
+For the menu this is the perm:
+prodigy.djstation.djtype.astronaut
+prodigy.djstation.djtype.santa
+ect...
+
 [DjStation Configuration](http://pastebin.com/H06wqAdy)
