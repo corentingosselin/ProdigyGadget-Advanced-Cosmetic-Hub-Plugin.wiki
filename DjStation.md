@@ -1,6 +1,13 @@
 **You can display all djstation commands by using: **
 /pg ds or /pg djstation
 
+Note that if you want a group of perm you can always do that:
+`prodigy.djstation.*`
+`prodigy.djstation.animation.*`
+`prodigy.djstation.djtype.*`
+`prodigy.djstation.music.*`
+
+
 **There is a list of commands:**
 
 /pg ds create `prodigy.djstation.create`
