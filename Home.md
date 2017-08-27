@@ -16,9 +16,10 @@
 
 [DjStation](https://github.com/coco5843/ProdigygadgetTitanium/wiki/DjStation)
 
-[Mood](https://github.com/coco5843/ProdigygadgetTitanium/wiki/DjStation)
+[Mood](https://github.com/coco5843/ProdigygadgetTitanium/wiki/mood)
 
-[DjStation](https://github.com/coco5843/ProdigygadgetTitanium/wiki/DjStation)
+[Suit](https://github.com/coco5843/ProdigygadgetTitanium/wiki/DjStation)
+
 **Tutorial:**
 
 [DjStation Tutorial](https://github.com/coco5843/ProdigygadgetTitanium/wiki/DjStation-tutorial)
