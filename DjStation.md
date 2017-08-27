@@ -25,6 +25,12 @@
 
 /pg ds set <type> , /pg ds set `To display the type list`
 
+**To add musics**
+
+Go to songs file and add nbs files findable on google.
+If you add for example: song1.nbs the perm for a player to use this song is:
+`prodigy.djstation.music.<song1>`
+
 **To select a djstation's cosmetic:**
 
 /pg ds join <DjType> , /pg ds join `To display the dj type list`
