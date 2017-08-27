@@ -18,13 +18,13 @@ There is no permission when you interact with the selector, you can disable it t
 You can add with worldguard some regions to prevent player from using cosmetics:
 /pg blacklist add <regionname>
 /pg blacklist remove <regionname>
-Perm for both: prodigy.global.blacklist
-You can bypass the protected region: prodigy.global.blacklist.bypass
+Perm for both: `prodigy.global.blacklist`
+You can bypass the protected region: `prodigy.global.blacklist.bypass`
 
 AntiLag System:
 
-Clear all cosmetics players: /pg clear: prodigy.global.clear
-Toggle antilag system, prevent player from using cosmetic /pg antilag: prodigy.global.antilag
+Clear all cosmetics players: /pg clear: `prodigy.global.clear`
+Toggle antilag system, prevent player from using cosmetic /pg antilag: `prodigy.global.antilag`
 
 
 
