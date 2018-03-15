@@ -1,4 +1,6 @@
 ### Welcome to the ProdigygadgetTitanium wiki!
+ProdigyGadget is the most optimized, well designed spigot cosmetic plugin, after trying it you will never use another cosmetic plugin for your lobby server
+https://www.spigotmc.org/resources/prodigygadget-diamond-advanced-cosmetic-plugin.1335/
 
 ## Here you could find all of these informations:
 
